@@ -17,15 +17,15 @@
 
 ## 摘要
 
-具備 10 年以上經驗的資深軟體工程師，專注於以 React 與 TypeScript 開發複雜的應用程式，並具備 Node.js、PHP 和 Java 後端經驗。曾於 LottieFiles 與 Phase 開發動畫編輯器的核心功能，並協助 Phase 動畫編輯器公開上線。在 ShopBack 優化 Chrome 擴充功能的效能和品質。建置 AI 代理協調工作流程，整合測試、驗證與程式碼審查，自動化從需求分析到 PR 交付的開發流程。
+具備 10 年以上大型 Web 應用開發經驗的資深軟體工程師，專精以 React 與 TypeScript 打造編輯器類的複雜前端，並具備後端經驗，能從整體系統的角度做技術決策。近期專注於將 AI 發展為端到端的開發流程。
 
 ## 經歷
 
 ### Senior Front-end Engineer, <a href="https://lottiefiles.com" target="_blank">LottieFiles</a>&nbsp;<small><time class="term">2025/12 - 2026/08</time>&nbsp;<span class="job-location">遠端</span></small>
 
-- 於全球擁有 1600 萬以上使用者的 LottieFiles，負責開發動畫編輯器前端的核心功能，包含 Motion Token、Text Engine、State Machine及 Multi-animation 等，拓展動畫創作與互動設計能力
-- 提升動畫編輯器的穩定性，橫跨 12 個相關專案追蹤與問題分析，涵蓋 ThorVG WASM 渲染引擎、TypeScript/Rust 開發的 dotLottie Player、toolkit-js 轉譯層 及基於 QuickJS 的 Plugin 系統，並於負責的模組實作修復與整合
-- 從零建置 AI 工作流程，將 E2E 測試、驗證、影片分析、code review 等多項 AI skills 整合為 AI 代理協調（Agent Orchestration）架構，自動化從需求診斷到 PR 交付的完整開發流程
+- 於全球擁有 1600 萬以上使用者的 LottieFiles，負責開發動畫編輯器前端的核心功能與效能優化，包含 Motion Token、Text Engine、State Machine及 Multi-animation 等，拓展動畫創作與互動設計能力
+- 提升動畫編輯器的穩定性，橫跨數十個相關專案追蹤與問題分析，涵蓋 ThorVG WASM 渲染引擎、TypeScript/Rust 開發的 dotLottie Player、toolkit-js 轉譯層 及基於 QuickJS 的 Plugin 系統，並於負責的模組實作修復與整合
+- 建置 AI 代理協調（Agent Orchestration）架構，整合上下文管理、monorepo 程式碼檢索與規範化的 agent skills，自動化從需求分析到 PR 交付的完整開發流程
 
 ### Senior Software Engineer, Phase&nbsp;<small><time class="term">2023/11 - 2025/07</time>&nbsp;<span class="job-location">台北 (部分遠端)</span></small>
 
@@ -58,8 +58,8 @@
 ## 技能
 
 <div class="skills-list">
-<p><strong>軟體開發</strong> React, Vue, JavaScript, TypeScript, Node.js, PHP, Java, Canvas/SVG, WebAssembly, Performance Optimization, System Reliability, Docker, CI/CD</p>
-<p><strong>AI 工程</strong> Claude Code, Agent Orchestration, Prompt & Context Engineering, Tool Calling/MCP, Evaluation & Verification</p>
+<p><strong>軟體開發</strong> React, Vue, JavaScript, TypeScript, Node.js, PHP, Java, REST APIs, MySQL, MongoDB, Canvas/SVG, WebAssembly, Performance Optimization, System Reliability, Docker, Cloudflare, n8n, CI/CD</p>
+<p><strong>AI 工程</strong> Claude Code, Agent Orchestration, Agent Skills & Hooks, Codebase Indexing, Prompt & Context Engineering, Tool Calling/MCP, Evaluation & Verification</p>
 </div>
 
 </div>
