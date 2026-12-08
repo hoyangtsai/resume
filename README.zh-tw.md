@@ -23,8 +23,8 @@
 
 ### Senior Front-end Engineer, <a href="https://lottiefiles.com" target="_blank">LottieFiles</a>&nbsp;<small><time class="term">2025/12 - 2026/08</time>&nbsp;<span class="job-location">遠端</span></small>
 
-- 於全球擁有 1600 萬以上使用者的 LottieFiles，負責開發動畫編輯器前端的核心功能與效能優化，包含 Motion Token、Text Engine、State Machine及 Multi-animation 等，拓展動畫創作與互動設計能力
-- 提升動畫編輯器的穩定性，橫跨數十個相關專案追蹤與問題分析，涵蓋 ThorVG WASM 渲染引擎、TypeScript/Rust 開發的 dotLottie Player、toolkit-js 轉譯層 及基於 QuickJS 的 Plugin 系統，並於負責的模組實作修復與整合
+- 為全球擁有 1600 萬以上使用者的平台開發動畫編輯器核心功能，包含 Motion Token、Text Engine、State Machine 與 Multi-animation，並優化編輯器效能
+- 追蹤並分析 ThorVG WASM 渲染引擎、TypeScript/Rust 開發的 dotLottie Player、toolkit-js 轉譯層及基於 QuickJS 的 Plugin 系統中的問題，提升動畫編輯器的穩定性
 - 建置 AI 代理協調（Agent Orchestration）架構，整合上下文管理、monorepo 程式碼檢索與規範化的 agent skills，自動化從需求分析到 PR 交付的完整開發流程
 
 ### Senior Software Engineer, Phase&nbsp;<small><time class="term">2023/11 - 2025/07</time>&nbsp;<span class="job-location">台北 (部分遠端)</span></small>

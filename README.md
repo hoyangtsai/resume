@@ -23,8 +23,8 @@ Senior software engineer with 10+ years building large-scale web applications, s
 
 ### Senior Front-end Engineer, <a href="https://lottiefiles.com" target="_blank">LottieFiles</a>&nbsp;<small><time class="term">2025/12 - 2026/08</time>&nbsp;<span class="job-location">Remote</span></small>
 
-- Developed core front-end features and optimized performance for the animation editor at LottieFiles, a platform with over 16 million users worldwide, including Motion Token, Text Engine, State Machine, and Multi-animation, expanding animation creation and interactive design capabilities
-- Improved animation editor stability by tracing and analyzing issues across dozens of related projects, including the ThorVG WASM rendering engine, the TypeScript/Rust-based dotLottie Player, the toolkit-js conversion layer, and the QuickJS-based plugin system; implemented fixes and integrations within owned modules
+- Developed core features of the animation editor for a platform with 16M+ users, including Motion Token, Text Engine, State Machine, and Multi-animation, and optimized editor performance
+- Improved the animation editor’s stability by tracing and analyzing issues across the ThorVG WASM rendering engine, the TypeScript/Rust-based dotLottie Player, the toolkit-js conversion layer, and the QuickJS-based plugin system
 - Built an agent orchestration architecture that combines context management, monorepo code indexing and standardized agent skills to automate the full development workflow, from requirements analysis to PR delivery
 
 ### Senior Software Engineer, Phase&nbsp;<small><time class="term">2023/11 - 2025/07</time>&nbsp;<span class="job-location">Taipei, Taiwan (Hybrid)</span></small>
