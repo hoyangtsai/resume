@@ -25,7 +25,7 @@
 
 - 為全球擁有 1600 萬以上使用者的平台開發動畫編輯器核心功能，包含 Motion Token、Text Engine、State Machine 與 Multi-animation，並優化編輯器效能
 - 追蹤並分析 ThorVG WASM 渲染引擎、TypeScript/Rust 開發的 dotLottie Player、toolkit-js 轉譯層及基於 QuickJS 的 Plugin 系統中的問題，提升動畫編輯器的穩定性
-- 建置 AI 代理協調（Agent Orchestration）架構，整合上下文管理、monorepo 程式碼檢索與規範化的 agent skills，自動化從需求分析到 PR 交付的完整開發流程
+- 建置 AI 代理協調架構，結合共享上下文、monorepo 程式碼檢索與規範化的 agent skills，讓需求從分析自動推進到可審查的 PR，並維持一致且經過驗證的產出品質
 
 ### Senior Software Engineer, Phase&nbsp;<small><time class="term">2023/11 - 2025/07</time>&nbsp;<span class="job-location">台北 (部分遠端)</span></small>
 
